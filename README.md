@@ -23,13 +23,17 @@
 ### 1.2 其它可参考的项目
 1. [KDBot](https://github.com/MDJSJ/ros2_slam)
 
-    这是一个完整的ROS2学习项目，包含两轮差速底盘机器人、多种传感器和SLAM功能的Gazebo仿真。
+    这是一个完整的ROS2学习项目，包含两轮差速底盘机器人、多种传感器和SLAM功能的Gazebo仿真
+
+    还有详细的仿真步骤讲解，关键概念的介绍，唯一的不足就是在我的电脑上跑不起来
 
 2. [yahboom_rosmaster](https://github.com/automaticaddison/yahboom_rosmaster)
 
     本项目基于Ubuntu 24.04 + ROS2 Jazzy，是一个麦轮小车，SLAM + AprilTag
 
     它有丰富的[学习资料](https://automaticaddison.com/autonomous-docking-with-apriltags-using-nav2-ros-2-jazzy/)，简易教程见[rosmaster-x3-gazebo-jazzy](https://github.com/aryan-py/rosmaster-x3-gazebo-jazzy)
+
+    如果你想完全掌握ROS2，那么这个项目不可错过
 
     如果你在虚拟机里（笔者使用VMware 25H2）使用本项目，则可能遇到gz sim画面闪烁的问题，此时，首先排查是否已安装`open-vm-tools`，随后，在虚拟机设置里勾选`加速3D图形`。随后，尝试
 
@@ -62,8 +66,10 @@
 
 5. 使用`Astryin`分析速度图和轨迹图
 
+    由于数据缺失，Astryin只对激光SLAM导航的数据有较好的结果
+
 <div style="display: flex; gap: 10px; align-items: center;">
-  <img src="./others/pics/velocity.png" alt="速度图" height="300">
+  <img src="./others/pics/velocity.png" alt="速度图" height="200">
   <img src="./others/pics/traje.png" alt="轨迹图" height="300">
 </div>
 
